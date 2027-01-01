@@ -1,0 +1,19 @@
+[package]
+name = "restx"
+version = "0.1.0"
+edition = "2021"
+authors = ["Dr. Sohil Momin"]
+license = "MIT"
+description = "Native GUI API Client, cURL Importer & DNS/TCP/TTFB Latency Profiler"
+
+[dependencies]
+eframe = "0.29"
+ureq = "2.10"
+arboard = "3.4"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
