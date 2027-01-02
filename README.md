@@ -28,6 +28,8 @@ cargo test
 
 Release profile: `opt-level = "z"`, LTO, one codegen unit, `panic = "abort"`, stripped. Budgets: Binary `< 6 MB` | Peak RAM `< 28 MB`.
 
+**Linux:** the same source builds on Ubuntu — CI runs check, test and a release build on `ubuntu-latest`, and the release carries a `restx-linux-x64.tar.gz`.
+
 ## Docs
 
 | File | Contents |
