@@ -10,6 +10,8 @@ Native GUI API Client, cURL Importer & DNS/TCP/TTFB Latency Profiler.
 
 [![licence](https://img.shields.io/badge/licence-MIT-blue)](LICENSE) [![rust](https://img.shields.io/badge/rust-2021-orange)](Cargo.toml) [![platform](https://img.shields.io/badge/platform-windows%2010%20%2F%2011%20%C2%B7%20linux-lightgrey)](#build) [![mode](https://img.shields.io/badge/mode-native%20GUI-informational)](#what-it-does)
 
+**Page:** https://drsamonline.github.io/restx/
+
 ## What it does
 
 Lightweight native API workstation (zero Electron):
