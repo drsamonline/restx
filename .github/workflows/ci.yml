@@ -67,3 +67,7 @@ jobs:
           else
             echo "no release v$ver yet"
           fi
+      - name: gate-kit claims
+        run: |
+          curl -sL https://raw.githubusercontent.com/drsamonline/gate-kit/main/gate-kit.js -o gate-kit.js
+          node gate-kit.js claims

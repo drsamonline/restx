@@ -30,6 +30,8 @@ Release profile: `opt-level = "z"`, LTO, one codegen unit, `panic = "abort"`, st
 
 **Linux:** the same source builds on Ubuntu — CI runs check, test and a release build on `ubuntu-latest`, and the release carries a `restx-linux-x64.tar.gz`.
 
+**Tests:** 4 passed — `cargo test`, run in CI on Windows and Linux.
+
 ## Docs
 
 | File | Contents |
