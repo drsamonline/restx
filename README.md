@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="restx: Native GUI API Client, cURL Importer & DNS/TCP/TTFB Latency Profiler" width="100%">
+  <img src="assets/readme/card.svg" alt="restx: API client, cURL importer and DNS, TCP, TTFB latency profiler" width="100%">
 </p>
 <!-- visual:end -->
 
