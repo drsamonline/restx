@@ -28,7 +28,9 @@ pub fn tokenize_shell(input: &str) -> Result<Vec<String>, String> {
                 } else if ch == '\\' {
                     if let Some(&next) = chars.peek() {
                         if matches!(next, '"' | '\\' | '$' | '`') {
-                            cur.push(chars.next().unwrap());
+                            if let Some(c) = chars.next() {
+                                cur.push(c);
+                            }
                         } else {
                             cur.push(ch);
                         }
@@ -49,7 +51,9 @@ pub fn tokenize_shell(input: &str) -> Result<Vec<String>, String> {
                             }
                             continue;
                         }
-                        cur.push(chars.next().unwrap());
+                        if let Some(c) = chars.next() {
+                            cur.push(c);
+                        }
                         in_token = true;
                     }
                 } else if ch == '\'' || ch == '"' {
