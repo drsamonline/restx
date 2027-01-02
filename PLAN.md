@@ -15,7 +15,7 @@ Audit run on 2027-01-02 against the repository at that date.
 
 ## Fixes
 
-- Drop the local `file:///G:/...` provenance links in the docs (2 of them). They point at a folder that only exists on the build machine.
+- Done on 2027-01-02: the 2 local `file:///G:/...` provenance links were removed from the docs.
 - 2 `.unwrap()` calls in the source, 2 of them in `src/core/curl.rs`. Replace with handled errors so a bad file or a missing API cannot panic the app.
 - No CHANGELOG.md yet.
 

@@ -4,7 +4,7 @@
 **Language:** Rust 2021  
 **Mode:** **Native Desktop GUI** (`eframe`/`egui`)  
 **Targets:** Windows 10/11 & Linux  
-**Provenance:** Consolidates [`RESTX.md`](file:///G:/Users/Admin/Desktop/APPS/IDEAS/RESTX.md) and [`WEBSTAT.md`](file:///G:/Users/Admin/Desktop/APPS/IDEAS/WEBSTAT.md).  
+**Provenance:** Consolidates `RESTX.md` and `WEBSTAT.md`.  
 **Budgets:** Binary `< 6 MB` | Peak RAM `< 28 MB`
 
 ---
