@@ -104,51 +104,7 @@ impl RestxApp {
     }
 
     fn apply_theme(&mut self, ctx: &egui::Context) {
-        if self.visuals_applied == Some(self.dark_mode) {
-            return;
-        }
-        let mut visuals = if self.dark_mode {
-            egui::Visuals::dark()
-        } else {
-            egui::Visuals::light()
-        };
-        let sq = egui::Rounding::same(2.0);
-        visuals.window_rounding = sq;
-        visuals.widgets.noninteractive.rounding = sq;
-        visuals.widgets.inactive.rounding = sq;
-        visuals.widgets.hovered.rounding = sq;
-        visuals.widgets.active.rounding = sq;
-        visuals.widgets.open.rounding = sq;
-        if self.dark_mode {
-            visuals.panel_fill = egui::Color32::from_rgb(13, 17, 23);
-            visuals.extreme_bg_color = egui::Color32::from_rgb(8, 11, 16);
-            visuals.widgets.noninteractive.bg_fill = egui::Color32::from_rgb(22, 27, 34);
-            visuals.widgets.noninteractive.bg_stroke = egui::Stroke::new(1.0_f32, egui::Color32::from_rgb(48, 54, 61));
-            visuals.widgets.inactive.bg_fill = egui::Color32::from_rgb(31, 41, 55);
-            visuals.widgets.inactive.bg_stroke = egui::Stroke::new(1.0_f32, egui::Color32::from_rgb(55, 65, 81));
-            visuals.widgets.hovered.bg_fill = egui::Color32::from_rgb(0, 120, 212);
-            visuals.widgets.hovered.bg_stroke = egui::Stroke::new(1.0_f32, egui::Color32::from_rgb(56, 189, 248));
-            visuals.widgets.active.bg_fill = egui::Color32::from_rgb(0, 90, 158);
-            visuals.selection.bg_fill = egui::Color32::from_rgb(0, 120, 212);
-        } else {
-            visuals.panel_fill = egui::Color32::from_rgb(243, 243, 243);
-            visuals.extreme_bg_color = egui::Color32::WHITE;
-            visuals.widgets.noninteractive.bg_fill = egui::Color32::WHITE;
-            visuals.widgets.noninteractive.bg_stroke = egui::Stroke::new(1.0_f32, egui::Color32::from_rgb(209, 213, 219));
-            visuals.widgets.inactive.bg_fill = egui::Color32::from_rgb(229, 231, 235);
-            visuals.widgets.inactive.bg_stroke = egui::Stroke::new(1.0_f32, egui::Color32::from_rgb(209, 213, 219));
-            visuals.widgets.hovered.bg_fill = egui::Color32::from_rgb(0, 120, 212);
-            visuals.widgets.hovered.fg_stroke = egui::Stroke::new(1.0_f32, egui::Color32::WHITE);
-            visuals.selection.bg_fill = egui::Color32::from_rgb(0, 120, 212);
-        }
-        ctx.set_visuals(visuals);
-        let mut style = (*ctx.style()).clone();
-        style.spacing.button_padding = egui::vec2(12.0, 6.0);
-        style.spacing.item_spacing = egui::vec2(8.0, 8.0);
-        style.spacing.window_margin = egui::Margin::same(12.0);
-        style.spacing.indent = 16.0;
-        ctx.set_style(style);
-        self.visuals_applied = Some(self.dark_mode);
+        egui_kit::apply_theme(ctx, self.dark_mode, &mut self.visuals_applied);
     }
 }
 

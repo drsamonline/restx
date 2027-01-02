@@ -7,6 +7,7 @@ license = "MIT"
 description = "Native GUI API Client, cURL Importer & DNS/TCP/TTFB Latency Profiler"
 
 [dependencies]
+egui-kit = { git = "https://github.com/drsamonline/egui-kit" }
 eframe = "0.29"
 ureq = "2.10"
 arboard = "3.4"
