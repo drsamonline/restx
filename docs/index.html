@@ -50,6 +50,10 @@ h1{font-size:clamp(2rem,5vw,3rem);margin:0 0 12px;letter-spacing:-.02em}
 h2{font-size:1.2rem;margin:40px 0 10px}
 pre.cmd{background:var(--ink);color:var(--paper);padding:14px 16px;border-radius:10px;overflow:auto}
 
+
+.shot{margin:24px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.shot img{display:block;width:100%}
+.shot figcaption{font-size:12px;color:var(--muted);padding:8px 12px}
 </style>
 </head>
 <body>
@@ -81,6 +85,7 @@ pre.cmd{background:var(--ink);color:var(--paper);padding:14px 16px;border-radius
   </div>
 </section>
 
+<figure class="shot"><img src="assets/app-desktop.png" alt="restx running on Linux"><figcaption>The restx window, running on Linux.</figcaption></figure>
 <h2>Build it</h2>
 <pre class="cmd"><code>cargo build --release
 cargo test</code></pre>
